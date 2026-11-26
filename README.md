@@ -24,6 +24,17 @@ This repository contains the first public preprint edition and its supporting do
 | Paper II, conjecture | [10.5281/zenodo.23987256](https://doi.org/10.5281/zenodo.23987256) |
 | Paper III, prescribed types and abundance | [10.5281/zenodo.24201563](https://doi.org/10.5281/zenodo.24201563) |
 
+## Palomar registry / Registro Palomar
+
+The Lean formalizations of Papers I–II (one shared development) and of Paper III are registered in [Palomar](https://palomar-registry.org), a registry of Lean-verified results that rebuilds the sources, checks the stated theorems against a Mathlib-only challenge file and replays the proofs in independent kernels.
+
+| Work | Palomar | Lean source |
+|---|---|---|
+| Papers I and II | **Registered** as [PALOMAR-2026-11-07-000002](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-07-000002&version=1) (version 1, 7 November 2026) · [archived copy](https://github.com/PalomarArchive/jtraverso--cdr-palomar-kernel--853fb49173b4/tree/palomar/PALOMAR-2026-11-07-000002-v1/5d1e6fe301e5fc01c92f6145aa34fddfe9c2bd10) | [jtraverso/cdr-palomar-kernel @ 5d1e6fe](https://github.com/jtraverso/cdr-palomar-kernel/tree/5d1e6fe301e5fc01c92f6145aa34fddfe9c2bd10) |
+| Paper III | **Registered** as [PALOMAR-2026-11-16-000019](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-16-000019&version=1) (version 1, 16 November 2026) · [archived copy](https://github.com/PalomarArchive/jtraverso--cdr-palomar-kernel--853fb49173b4/tree/palomar/PALOMAR-2026-11-16-000019-v1/dd0a6595d5c45372ffadd19a35e3775e9b930f55) | [jtraverso/cdr-palomar-kernel @ dd0a659](https://github.com/jtraverso/cdr-palomar-kernel/tree/dd0a6595d5c45372ffadd19a35e3775e9b930f55) |
+
+*En español:* las formalizaciones en Lean de los Artículos I–II (un desarrollo común) y del Artículo III están registradas en Palomar (Artículos I–II: PALOMAR-2026-11-07-000002; Artículo III: PALOMAR-2026-11-16-000019).
+
 BKLS is publicly registered as [PALOMAR-2026-11-06-000002 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-11-06-000002&version=1), at the same source revision used by the frozen dependency. See the [public registration record](publication/audit/BKLS_PALOMAR.json).
 
 Supplementary references [S1], [S2], etc. print the resource addresses in each PDF. The bibliography checker also checks actual PDF hyperlink destinations. The [publication checks](publication/RELEASE_CHECKS.json) supplement the retained mathematical audit; no new Lean build was performed.
